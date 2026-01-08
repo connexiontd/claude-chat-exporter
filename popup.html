@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 280px;
+      padding: 15px;
+      font-family: system-ui, sans-serif;
+      text-align: center;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      font-size: 14px;
+      background: #da7756;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    button:hover {
+      background: #c56545;
+    }
+
+    #analyze {
+      background: #555;
+      font-size: 12px;
+      padding: 8px;
+    }
+
+    #analyze:hover {
+      background: #444;
+    }
+
+    #status {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #666;
+    }
+
+    #analysis {
+      margin-top: 10px;
+      text-align: left;
+      font-size: 10px;
+      background: #f5f5f5;
+      padding: 8px;
+      border-radius: 4px;
+      max-height: 200px;
+      overflow-y: auto;
+      display: none;
+    }
+
+    #analysis pre {
+      margin: 0;
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+  </style>
+</head>
+
+<body>
+  <button id="download">📥 Descargar Chat</button>
+  <button id="analyze">🔍 Analizar DOM</button>
+  <div id="status"></div>
+  <div id="analysis">
+    <pre id="analysisContent"></pre>
+  </div>
+  <script src="popup.js"></script>
+</body>
+
+</html>
